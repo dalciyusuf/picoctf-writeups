@@ -1,0 +1,4 @@
+# Bayrak notları ve indirilen soru dosyaları depoya girmez.
+*flag*.txt
+*bayrak*.txt
+dosyalar/
