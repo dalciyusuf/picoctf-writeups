@@ -1,10 +1,23 @@
-# Soru adı
+<p align="center"><img src="../gorseller/soru-adi.svg" alt="Soru adı" width="100%"></p>
 
-[Soru sayfası](https://learn.cylabacademy.org/library) · Kategori · Zorluk
+<img src="../gorseller/etiket/easy.svg" alt="Easy"> <img src="../gorseller/etiket/forensics.svg" alt="Forensics"> <img src="../gorseller/etiket/picoctf.svg" alt="picoCTF">
 
-<!-- Kısa yaz, arkadaşına anlatır gibi: ne istiyordu (kendi cümlenle), ne denedin, nerede takıldın, nasıl çözdün. İpucu aldıysan söyle. -->
+**CTF linki:** [Soru adı](https://learn.cylabacademy.org/library)
+
+> [!NOTE]
+> Soru ne istiyordu, kendi cümlenle.
+
+## 🔴 Adım 1: İlk deneme
+
+<!-- Kısa yaz, arkadaşına anlatır gibi. Takıldıysan yanlışı ve doğrusunu diff bloğunda göster. Ekran görüntüsü: ![açıklama](../gorseller/soru-adi-1.png), bayrak görünmesin. -->
+
+## 🟢 Adım 2: Çözüm
 
 ```bash
 ```
 
-<!-- Varsa çözmenin başka yolları. Bayrak yazılmaz: picoCTF{...} yaz. -->
+## 🚩 Adım 3: Bayrak
+
+`picoCTF{...}`
+
+## 💡 Başka yol

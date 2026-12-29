@@ -1,25 +1,38 @@
-# Super SSH
+<p align="center"><img src="../gorseller/super-ssh.svg" alt="Super SSH" width="100%"></p>
 
-[Soru sayfası](https://learn.cylabacademy.org/library) · General Skills · Easy
+<img src="../gorseller/etiket/easy.svg" alt="Easy"> <img src="../gorseller/etiket/general-skills.svg" alt="General Skills"> <img src="../gorseller/etiket/picoctf.svg" alt="picoCTF">
 
-Verilen sunucuya SSH ile bağlanmamı istiyordu. Kullanıcı adı, port ve şifre soru sayfasında yazıyor.
+**CTF linki:** [Challenge Library](https://learn.cylabacademy.org/library) içinde "Super SSH"
 
-İlk denemede bağlanamadım. Şunu yazmışım:
+> [!NOTE]
+> Soru, verilen sunucuya SSH ile bağlanmamı istiyordu. Kullanıcı adı, port ve şifre soru sayfasında yazıyor.
 
-```bash
-ssh ctf-player chatelaine.cylabacademy.net -p 45749
+## 🔴 Adım 1: İlk deneme
+
+İlk yazdığım komutla bağlanamadım. Kullanıcı adıyla sunucunun arasına `@` koymayı unutmuşum. Boşluk bırakınca SSH `ctf-player`'ı sunucu adı sanıyor. Hatayı sorunca öğrendim.
+
+```diff
+- ssh ctf-player chatelaine.cylabacademy.net -p 45749
++ ssh ctf-player@chatelaine.cylabacademy.net -p 45749
 ```
 
-Kullanıcı adıyla sunucunun arasına `@` koymayı unutmuşum. Boşluk bırakınca SSH `ctf-player`'ı sunucu adı sanıyor. Hatayı sorunca öğrendim, doğrusu:
+## 🟢 Adım 2: Bağlanmak
 
 ```bash
 ssh ctf-player@chatelaine.cylabacademy.net -p 45749
 ```
+
+> [!WARNING]
+> Port her seferinde değişebilir, soru sayfasındakini yazmak lazım.
+
+## 🚩 Adım 3: Bayrak
+
+Bağlanınca bayrak geliyor: `picoCTF{...}`
+
+## 💡 Başka yol
 
 `@` kullanmadan da oluyor, kullanıcı adını `-l` ile veriyorsun:
 
 ```bash
 ssh -l ctf-player chatelaine.cylabacademy.net -p 45749
 ```
-
-Port her seferinde değişebilir, soru sayfasındakini yazmak lazım. Bağlanınca bayrak geliyor: `picoCTF{...}`
