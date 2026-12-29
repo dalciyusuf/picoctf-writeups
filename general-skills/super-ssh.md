@@ -25,6 +25,8 @@ ssh ctf-player@chatelaine.cylabacademy.net -p 45749
 > [!WARNING]
 > Port her seferinde değişebilir, soru sayfasındakini yazmak lazım.
 
+İlk bağlantıda sorarsa `yes` yaz, sonra soru sayfasındaki şifreyi gir. Şifre yazarken ekranda görünmez, bu normal.
+
 ## 🚩 Adım 3: Bayrak
 
 Bağlanınca bayrak geliyor: `picoCTF{...}`
