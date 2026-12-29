@@ -7,8 +7,11 @@
 
 ## 🚩 Çözülenler
 
+Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://learn.cylabacademy.org/learning-paths/18), 24 sorudan 9'u tamam. Sıradaki soru: **Insp3ct0r**.
+
 | Soru | Kategori | Zorluk | Yazı |
 | --- | --- | --- | :---: |
+| **[Obedient Cat](https://learn.cylabacademy.org/library/147)** | <img src="gorseller/etiket/general-skills.svg" alt="General Skills"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Oku](general-skills/obedient-cat.md) |
 | **[Super SSH](https://learn.cylabacademy.org/library/424)** | <img src="gorseller/etiket/general-skills.svg" alt="General Skills"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Oku](general-skills/super-ssh.md) |
 | **[What's a Netcat?](https://learn.cylabacademy.org/library/34)** | <img src="gorseller/etiket/general-skills.svg" alt="General Skills"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Oku](general-skills/whats-a-netcat.md) |
 | **[Mod 26](https://learn.cylabacademy.org/library/144)** | <img src="gorseller/etiket/cryptography.svg" alt="Cryptography"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Oku](cryptography/mod-26.md) |

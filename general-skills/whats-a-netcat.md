@@ -9,11 +9,11 @@
 
 ## 🟡 Adım 1: Bilgileri al
 
-Soru sayfasından sunucu adını ve portu al.
+Soru sayfasında **Launch Instance**'a bas. Sunucu açılınca adı ve portu aynı yerde çıkıyor.
 
 ## 🟢 Adım 2: Bağlan
 
-`nc`, sonra sunucu, sonra port. Port her seferinde değişebilir:
+`nc`, sonra sunucu, sonra port. `<sunucu>` yerine kendi sayfandaki adı, `44819` yerine kendi portunu yaz:
 
 ```bash
 nc <sunucu> 44819

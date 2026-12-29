@@ -9,7 +9,7 @@
 
 ## 🟡 Adım 1: Bilgileri al
 
-Soru sayfasında sunucuyu başlat. Kullanıcı adı, sunucu, port ve şifre orada yazıyor.
+Soru sayfasında **Launch Instance**'a bas. Sunucu açılınca kullanıcı adı, sunucu, port ve şifre aynı yerde çıkıyor.
 
 ## 🟢 Adım 2: Bağlan
 

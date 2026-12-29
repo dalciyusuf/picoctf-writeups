@@ -7,24 +7,23 @@
 > [!NOTE]
 > Soru `warm` adında bir program veriyor ve yardım seçeneğini açmanı istiyor. Buradaki "flag" bayrak değil, komutun yanına yazılan seçenek.
 
-## 🔴 Adım 1: İlk deneme
+## 🟡 Adım 1: Dosyayı indir
 
-Dosyayı indirip `cat` ile açtım, anlamsız karakterler çıktı. Çünkü bu bir metin değil, program. Okumak değil çalıştırmak gerekiyor.
+Soru sayfasından `warm` dosyasını indir, terminalde bulunduğu klasöre git:
 
-## 🟡 Adım 2: Çalıştırma izni ver
+```bash
+cd ~/Downloads
+```
 
-`./warm` yazınca `permission denied` dedi. Önce izin ver, sonra çalıştır:
+## 🟢 Adım 2: Çalıştırma izni ver
 
 ```bash
 chmod +x warm
-./warm
 ```
 
-`./` "bulunduğum klasördeki dosya" demek.
+## 🟢 Adım 3: Yardımını aç
 
-## 🟢 Adım 3: Yardımı aç
-
-Program açılınca ne yapabildiğini öğrenmek için `-h` istediğini kendisi söylüyor:
+`./` "bulunduğum klasördeki dosya" demek, `-h` da yardım seçeneği:
 
 ```bash
 ./warm -h
@@ -32,7 +31,12 @@ Program açılınca ne yapabildiğini öğrenmek için `-h` istediğini kendisi 
 
 ## 🚩 Adım 4: Bayrak
 
-Bayrak yardım metninin içinde: `picoCTF{...}`
+Yardım metninin içinde: `picoCTF{...}`
+
+## 🔴 Ben nerede takıldım?
+
+- Dosyayı `cat` ile açtım, anlamsız karakterler çıktı. Bu metin değil program, okumak değil çalıştırmak gerekiyor.
+- İzin vermeden çalıştırınca `permission denied` aldım.
 
 > [!TIP]
 > Kali'de `/` tuşunu bulamıyorsan klavye düzenini değiştir: `setxkbmap us`, Türkçeye dönmek için `setxkbmap tr`.
