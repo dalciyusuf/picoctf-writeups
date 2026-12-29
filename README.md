@@ -10,6 +10,7 @@
 | Soru | Kategori | Zorluk | Yazı |
 | --- | --- | --- | :---: |
 | **Super SSH** | <img src="gorseller/etiket/general-skills.svg" alt="General Skills"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Oku](general-skills/super-ssh.md) |
+| **What's a Netcat?** | <img src="gorseller/etiket/general-skills.svg" alt="General Skills"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Oku](general-skills/whats-a-netcat.md) |
 | **RED** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Medium](https://medium.com/@dalciyusuf/red-picoctf-tr-1aa4e317420b) |
 | **CanYouSee** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Medium](https://medium.com/@dalciyusuf/canyousee-picoctf-dd3951eafc79) |
 
