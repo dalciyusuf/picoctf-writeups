@@ -3,7 +3,7 @@
 [picoCTF](https://learn.cylabacademy.org/library) (yeni adıyla CyLab Security Academy) sorularını çözerken yazdığım notlar.
 
 > [!IMPORTANT]
-> **Bayrak paylaşılmaz.** Bu depoda bayrakların yerine `picoCTF{...}` yazar ([kullanım şartları](https://cylabacademy.org/terms.html)). Çözmeyi düşünüyorsan önce kendin dene.
+> **Bayrak paylaşılmaz.** Bu depoda bayrakların yerine `picoCTF{...}` ya da `academy{...}` yazar ([kullanım şartları](https://cylabacademy.org/terms.html)). Çözmeyi düşünüyorsan önce kendin dene.
 
 ## 🚩 Çözülenler
 

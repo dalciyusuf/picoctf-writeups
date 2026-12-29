@@ -17,11 +17,21 @@ unzip Addadshashanammu.zip
 
 ## 🟢 Adım 2: En dibe in
 
-`cd Add` yazıp **Tab**'a bas. Her basışta bir sonraki klasör ekleniyor, yeni bir şey gelmeyene kadar devam et, sonra Enter.
+İç içe 7 klasör var. Önce ilkine gir:
+
+```bash
+cd Addadshashanammu
+```
+
+Sonra `cd ` yazıp **Tab**'a basmaya devam et. Her basışta bir klasör daha ekleniyor, kalan altısı tek satırda tamamlanıyor:
+
+```bash
+cd Almurbalarammi/Ashalmimilkala/Assurnabitashpi/Maelkashishi/Onnissiralis/Ularradallaku
+```
 
 ## 🟢 Adım 3: Programı çalıştır
 
-`ls` yazınca `fang-of-haynekhtnamet` çıkıyor. Bu bir program, `./f` yazıp **Tab** ile tamamla:
+`ls` yazınca iki dosya çıkıyor: `fang-of-haynekhtnamet` ve `fang-of-haynekhtnamet.c`. Uzantısız olan program, `.c` olan onun kaynak kodu. `./f` yazıp **Tab** ile tamamla:
 
 ```bash
 ./fang-of-haynekhtnamet
@@ -31,7 +41,7 @@ unzip Addadshashanammu.zip
 
 ## 🚩 Adım 4: Bayrak
 
-Program çalışınca ekranda: `picoCTF{...}`
+Program çalışınca ekranda: `*ZAP!* academy{...}`
 
 ## 🔴 Ben nerede takıldım?
 
