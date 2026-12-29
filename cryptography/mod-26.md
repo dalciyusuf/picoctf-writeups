@@ -13,11 +13,11 @@ Her harfi alfabede 13 harf ileri kaydırıyorsun. Alfabe 26 harf olduğu için 1
 
 ## 🟢 Adım 2: Çözmek
 
-Dosyadaki metni [CyberChef](https://gchq.github.io/CyberChef/)'e yapıştırıp **ROT13** işlemini eklemek yetiyor.
+[CyberChef](https://gchq.github.io/CyberChef/)'te çözdüm. Dosyadaki metni yapıştırıp **ROT13** işlemini eklemek yetti.
 
 ## 🚩 Adım 3: Bayrak
 
-Metin düzelince bayrak okunuyor: `picoCTF{...}`
+Metin düzelince bayrak okundu: `picoCTF{...}`
 
 ## 💡 Başka yol
 
