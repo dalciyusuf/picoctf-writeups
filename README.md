@@ -13,6 +13,8 @@
 | **[What's a Netcat?](https://learn.cylabacademy.org/library/34)** | <img src="gorseller/etiket/general-skills.svg" alt="General Skills"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Oku](general-skills/whats-a-netcat.md) |
 | **[Mod 26](https://learn.cylabacademy.org/library/144)** | <img src="gorseller/etiket/cryptography.svg" alt="Cryptography"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Oku](cryptography/mod-26.md) |
 | **[Warmed Up](https://learn.cylabacademy.org/library/58)** | <img src="gorseller/etiket/general-skills.svg" alt="General Skills"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Oku](general-skills/warmed-up.md) |
+| **[2warm](https://learn.cylabacademy.org/library/86)** | <img src="gorseller/etiket/general-skills.svg" alt="General Skills"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Oku](general-skills/2warm.md) |
+| **[Bases](https://learn.cylabacademy.org/library/67)** | <img src="gorseller/etiket/general-skills.svg" alt="General Skills"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Oku](general-skills/bases.md) |
 | **[RED](https://learn.cylabacademy.org/library/460)** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Medium](https://medium.com/@dalciyusuf/red-picoctf-tr-1aa4e317420b) |
 | **[CanYouSee](https://learn.cylabacademy.org/library/408)** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Medium](https://medium.com/@dalciyusuf/canyousee-picoctf-dd3951eafc79) |
 
