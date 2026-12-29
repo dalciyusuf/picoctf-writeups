@@ -7,32 +7,29 @@
 > [!NOTE]
 > Soru, onaltılık (base 16) bir sayının onluk (base 10) karşılığını istiyordu.
 
-## 🔴 Adım 1: İlk deneme
+## 🟡 Adım 1: Sayıyı al
 
-CyberChef'te **From Base** ve **To Base** işlemlerini ekledim ama çıktıda hata aldım. Sayıyı başındaki `0x` ile birlikte yapıştırmışım. `0x` sayının parçası değil, sadece "bu sayı onaltılık" demek.
+Sorudaki sayıyı [CyberChef](https://gchq.github.io/CyberChef/)'te **Input** kutusuna yapıştır, başındaki `0x`'i sil.
+
+## 🟢 Adım 2: Çevir
+
+Recipe alanına sırayla ekle:
+
+1. **From Base**, Radix `16`
+2. **To Base**, Radix `10`
+
+## 🚩 Adım 3: Bayrak
+
+**Output**'taki sayıyı süslü parantezin içine yaz: `picoCTF{...}`
+
+## 🔴 Ben nerede takıldım?
+
+`0x`'i silmediğim için hata aldım. `0x` sayının parçası değil, sadece "bu sayı onaltılık" demek.
 
 ```diff
 - 0x<sayı>
 + <sayı>
 ```
 
-## 🟢 Adım 2: Çevirmek
-
-[CyberChef](https://gchq.github.io/CyberChef/) ayarları şöyle:
-
-- **From Base:** Radix `16`
-- **To Base:** Radix `10`
-
-`0x`'i silince sonuç çıktı.
-
-## 🚩 Adım 3: Bayrak
-
-Çıkan sayıyı bayrak biçimine koydum: `picoCTF{...}`
-
-## 💡 Başka yol
-
-Terminalde tek satır, burada `0x` kalıyor:
-
-```bash
-echo $((0x<sayı>))
-```
+> [!TIP]
+> Terminalde tek satır, burada `0x` kalıyor: `echo $((0x<sayı>))`

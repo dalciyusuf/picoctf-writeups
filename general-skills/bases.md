@@ -7,31 +7,30 @@
 > [!NOTE]
 > Soru anlamsız görünen bir metin veriyor, ne anlama geldiğini soruyordu. Tek söylediği "base"lerle ilgili olduğuydu.
 
-## 🔴 Adım 1: İlk deneme
+## 🟡 Adım 1: Kodlamayı tanı
 
-Base64 olabileceğini düşündüm ama CyberChef'te ilk seferde çıktının sonunda `==` gördüm. Bu, metni çözmek yerine bir daha kodladığım anlamına geliyormuş.
+Metinde büyük harf, küçük harf ve rakam karışık. Bu Base64'e benziyor. Bazen sonunda `=` de olur.
+
+## 🟢 Adım 2: CyberChef'e yapıştır
+
+[CyberChef](https://gchq.github.io/CyberChef/)'i aç, metni **Input** kutusuna yapıştır.
+
+## 🟢 Adım 3: Çöz
+
+Recipe alanına **From Base64** ekle. Çıktıda okunur bir metin görmen lazım.
+
+## 🚩 Adım 4: Bayrak
+
+Çıkan metni süslü parantezin içine yaz: `picoCTF{...}`
+
+## 🔴 Ben nerede takıldım?
+
+İlk seferde çıktının sonunda `==` gördüm. Metni çözmek yerine bir daha kodlamışım.
 
 ```diff
 - To Base64
 + From Base64
 ```
 
-## 🟢 Adım 2: Çözmek
-
-[CyberChef](https://gchq.github.io/CyberChef/)'te **From Base64** ile okunur bir metin çıktı.
-
-## 🚩 Adım 3: Bayrak
-
-Çıkan metni bayrak biçimine koydum: `picoCTF{...}`
-
-## 💡 Base64 nasıl tanınır?
-
-- Büyük harf, küçük harf, rakam, `+` ve `/` karakterlerinden oluşur.
-- Sonunda bir ya da iki `=` olabilir, uzunluğu genelde 4'ün katıdır.
-- Emin olamazsan CyberChef'teki **Magic** işlemi hangi kodlama olduğunu tahmin ediyor.
-
-Terminalde de çözülüyor:
-
-```bash
-echo "<metin>" | base64 -d
-```
+> [!TIP]
+> Hangi kodlama olduğunu bilmiyorsan **Magic** işlemini ekle, tahmin ediyor. Terminalde: `echo "<metin>" | base64 -d`

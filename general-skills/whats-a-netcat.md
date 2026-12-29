@@ -7,28 +7,30 @@
 > [!NOTE]
 > Soru, verilen sunucunun portuna Netcat ile bağlanmamı istiyordu. Sunucu adı ve port soru sayfasında yazıyor.
 
-## 🔴 Adım 1: İlk deneme
+## 🟡 Adım 1: Bilgileri al
 
-Bir önceki soruda SSH'e portu `-p` ile vermiştim, burada da öyle yapmaya kalktım. Netcat'te hedef port öyle verilmiyormuş, adresin arkasına düz yazılıyor.
+Soru sayfasından sunucu adını ve portu al.
+
+## 🟢 Adım 2: Bağlan
+
+`nc`, sonra sunucu, sonra port. Port her seferinde değişebilir:
+
+```bash
+nc <sunucu> 44819
+```
+
+## 🚩 Adım 3: Bayrak
+
+Bağlanınca sunucu kendisi gönderiyor: `picoCTF{...}`
+
+## 🔴 Ben nerede takıldım?
+
+SSH'teki gibi portu `-p` ile vermeye kalktım. Netcat'te hedef port düz yazılıyor.
 
 ```diff
 - nc <sunucu> -p 44819
 + nc <sunucu> 44819
 ```
 
-## 🟢 Adım 2: Bağlanmak
-
-```bash
-nc <sunucu> 44819
-```
-
-> [!WARNING]
-> Port her seferinde değişebilir, soru sayfasındakini yazmak lazım.
-
-## 🚩 Adım 3: Bayrak
-
-Bağlanınca bayrak geldi: `picoCTF{...}`
-
-## 💡 SSH'ten farkı ne?
-
-SSH kullanıcı adı ve şifre ister, bağlantıyı şifreler ve karşıda bir terminal açar. Netcat porta düz bağlanır: giriş yok, şifreleme yok. Sunucu ne gönderirse onu görürsün, ne yazarsan o gider.
+> [!TIP]
+> **SSH'ten farkı:** SSH giriş ister, şifreler ve karşıda terminal açar. Netcat porta düz bağlanır; giriş de şifreleme de yok.

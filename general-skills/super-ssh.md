@@ -7,34 +7,34 @@
 > [!NOTE]
 > Soru, verilen sunucuya SSH ile bağlanmamı istiyordu. Kullanıcı adı, port ve şifre soru sayfasında yazıyor.
 
-## 🔴 Adım 1: İlk deneme
+## 🟡 Adım 1: Bilgileri al
 
-İlk yazdığım komutla bağlanamadım. Kullanıcı adıyla sunucunun arasına `@` koymayı unutmuşum. Boşluk bırakınca SSH `ctf-player`'ı sunucu adı sanıyor. Hatayı sorunca öğrendim.
+Soru sayfasında sunucuyu başlat. Kullanıcı adı, sunucu, port ve şifre orada yazıyor.
+
+## 🟢 Adım 2: Bağlan
+
+Port her seferinde değişebilir, kendi sayfandakini yaz:
+
+```bash
+ssh ctf-player@chatelaine.cylabacademy.net -p 45749
+```
+
+## 🟢 Adım 3: Şifreyi gir
+
+İlk bağlantıda sorarsa `yes` yaz, sonra şifreyi gir. Şifre yazarken ekranda görünmez, bu normal.
+
+## 🚩 Adım 4: Bayrak
+
+Bağlanınca ekranda: `picoCTF{...}`
+
+## 🔴 Ben nerede takıldım?
+
+`@` yerine boşluk bırakmışım. O zaman SSH `ctf-player`'ı sunucu adı sanıyor.
 
 ```diff
 - ssh ctf-player chatelaine.cylabacademy.net -p 45749
 + ssh ctf-player@chatelaine.cylabacademy.net -p 45749
 ```
 
-## 🟢 Adım 2: Bağlanmak
-
-```bash
-ssh ctf-player@chatelaine.cylabacademy.net -p 45749
-```
-
-> [!WARNING]
-> Port her seferinde değişebilir, soru sayfasındakini yazmak lazım.
-
-İlk bağlantıda sorarsa `yes` yaz, sonra soru sayfasındaki şifreyi gir. Şifre yazarken ekranda görünmez, bu normal.
-
-## 🚩 Adım 3: Bayrak
-
-Bağlanınca bayrak geliyor: `picoCTF{...}`
-
-## 💡 Başka yol
-
-`@` kullanmadan da oluyor, kullanıcı adını `-l` ile veriyorsun:
-
-```bash
-ssh -l ctf-player chatelaine.cylabacademy.net -p 45749
-```
+> [!TIP]
+> `@` yazamıyorsan kullanıcı adını `-l` ile ver: `ssh -l ctf-player <sunucu> -p <port>`

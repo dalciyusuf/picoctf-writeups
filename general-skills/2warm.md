@@ -7,27 +7,29 @@
 > [!NOTE]
 > Soru, onluk (base 10) bir sayının ikilik (base 2) karşılığını istiyordu.
 
-## 🟢 Adım 1: Kafadan çevirmek
+Araç kullanmadan, kafadan yapılıyor. Cevap ortaya çıkmasın diye adımları 13 sayısıyla gösteriyorum.
 
-Bunu araç kullanmadan yaptım. İkinin kuvvetlerini büyükten küçüğe dizdim, toplamı sayıyı veren kuvvetlerin altına 1, kalanlara 0 koydum. Aynı yöntem 13 sayısında şöyle görünüyor:
+## 🟡 Adım 1: İkinin kuvvetlerini diz
+
+Büyükten küçüğe, sayını geçmeyecek kadar: 8, 4, 2, 1. Senin sayın daha büyük, soluna 16 ve 32 de gelir.
+
+## 🟢 Adım 2: Toplamı bul
+
+Hangilerinin toplamı sayıyı veriyor? 8 + 4 + 1 = 13.
+
+## 🟢 Adım 3: 1 ve 0 koy
+
+Toplama girenlere 1, girmeyenlere 0:
 
 | 8 | 4 | 2 | 1 |
 | :---: | :---: | :---: | :---: |
 | 1 | 1 | 0 | 1 |
 
-8 + 4 + 1 = 13, soldan sağa okuyunca `1101`.
+Soldan sağa oku: `1101`. Aradaki sıfırları atlama, ben basamakları sayarken bir ara karıştırdım.
 
-> [!WARNING]
-> Aradaki sıfırları atlamamak lazım, ben basamakları sayarken bir ara karıştırdım.
+## 🚩 Adım 4: Bayrak
 
-## 🚩 Adım 2: Bayrak
+Kendi sayını süslü parantezin içine yaz: `picoCTF{...}`
 
-Çıkan sayıyı bayrak biçimine koydum: `picoCTF{...}`
-
-## 💡 Başka yol
-
-CyberChef'te **From Base** (Radix `10`) ve **To Base** (Radix `2`). Terminalde de:
-
-```bash
-echo "obase=2; <sayı>" | bc
-```
+> [!TIP]
+> Kontrol için CyberChef: **From Base** `10`, **To Base** `2`. Terminalde: `echo "obase=2; <sayı>" | bc`

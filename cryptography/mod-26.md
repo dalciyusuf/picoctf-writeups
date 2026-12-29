@@ -7,21 +7,25 @@
 > [!NOTE]
 > Soru, ROT13'ü bilip bilmediğimi soruyor ve içinde şifreli bir metin olan `values.txt` dosyasını veriyordu.
 
-## 🔵 Adım 1: ROT13 ne?
+## 🟡 Adım 1: Dosyayı aç
 
-Her harfi alfabede 13 harf ileri kaydırıyorsun. Alfabe 26 harf olduğu için 13 harf daha kaydırınca başa dönüyorsun, yani şifreleyen işlem çözen işlemin aynısı. Sorunun adı da buradan geliyor.
+`values.txt` dosyasını aç, içindeki şifreli metni kopyala.
 
-## 🟢 Adım 2: Çözmek
+## 🟢 Adım 2: CyberChef'e yapıştır
 
-[CyberChef](https://gchq.github.io/CyberChef/)'te çözdüm. Dosyadaki metni yapıştırıp **ROT13** işlemini eklemek yetti.
+[CyberChef](https://gchq.github.io/CyberChef/)'i aç, metni **Input** kutusuna yapıştır.
 
-## 🚩 Adım 3: Bayrak
+## 🟢 Adım 3: ROT13 ekle
 
-Metin düzelince bayrak okundu: `picoCTF{...}`
+Soldaki aramaya `ROT13` yaz, işlemi **Recipe** alanına sürükle.
 
-## 💡 Başka yol
+## 🚩 Adım 4: Bayrak
 
-Terminalde de aynı kaydırma yapılıyor:
+**Output** kutusunda okunuyor: `picoCTF{...}`
+
+## 💡 ROT13 ne?
+
+Her harfi alfabede 13 harf kaydırır. Alfabe 26 harf olduğu için aynı işlem metni geri de çözer, sorunun adı da buradan geliyor. Terminalde:
 
 ```bash
 cat values.txt | tr 'A-Za-z' 'N-ZA-Mn-za-m'
