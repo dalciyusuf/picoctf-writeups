@@ -2,7 +2,7 @@
 
 <img src="../gorseller/etiket/easy.svg" alt="Easy"> <img src="../gorseller/etiket/general-skills.svg" alt="General Skills"> <img src="../gorseller/etiket/picoctf.svg" alt="picoCTF">
 
-**CTF linki:** [Challenge Library](https://learn.cylabacademy.org/library) içinde "Super SSH"
+**CTF linki:** [Super SSH](https://learn.cylabacademy.org/library/424)
 
 > [!NOTE]
 > Soru, verilen sunucuya SSH ile bağlanmamı istiyordu. Kullanıcı adı, port ve şifre soru sayfasında yazıyor.

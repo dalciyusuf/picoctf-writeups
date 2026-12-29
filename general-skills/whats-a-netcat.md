@@ -2,7 +2,7 @@
 
 <img src="../gorseller/etiket/easy.svg" alt="Easy"> <img src="../gorseller/etiket/general-skills.svg" alt="General Skills"> <img src="../gorseller/etiket/picoctf.svg" alt="picoCTF">
 
-**CTF linki:** [Challenge Library](https://learn.cylabacademy.org/library) içinde "What's a Netcat?"
+**CTF linki:** [What's a Netcat?](https://learn.cylabacademy.org/library/34)
 
 > [!NOTE]
 > Soru, verilen sunucunun portuna Netcat ile bağlanmamı istiyordu. Sunucu adı ve port soru sayfasında yazıyor.
