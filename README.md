@@ -8,6 +8,7 @@
 
 | Soru | Kategori | Zorluk | Yazı |
 | --- | --- | --- | :---: |
+| Super SSH | General Skills | Easy | [✅](general-skills/super-ssh.md) |
 
 ## Düzen
 
