@@ -1,10 +1,10 @@
-<p align="center"><img src="../gorseller/wireshark-filtreler.svg" alt="Wireshark filtreleri" width="100%"></p>
+<p align="center"><img src="../../gorseller/wireshark-filtreler.svg" alt="Wireshark filtreleri" width="100%"></p>
 
 Wireshark ağ kartından geçen paketleri kaydedip gösteren bir araçtır. İki tür filtresi vardır ve yazımları birbirinden farklıdır. Yalnız izin verilen ağda kayıt al.
 
-## <img src="../gorseller/rehber/baslik-iki-filtre.svg" alt="İki ayrı filtre" width="100%">
+## <img src="../../gorseller/rehber/baslik-iki-filtre.svg" alt="İki ayrı filtre" width="100%">
 
-| | <img src="../gorseller/rehber/capture-filter.svg" alt="Capture filter"> | <img src="../gorseller/rehber/display-filter.svg" alt="Display filter"> |
+| | <img src="../../gorseller/rehber/capture-filter.svg" alt="Capture filter"> | <img src="../../gorseller/rehber/display-filter.svg" alt="Display filter"> |
 | --- | --- | --- |
 | Ne zaman | Kayıttan **önce** | Kayıttan **sonra** |
 | Uymayan paket | Dosyaya hiç girmez | Dosyada durur, yalnız gizlenir |
@@ -26,18 +26,18 @@ Port listesinde **virgül** gerekir (Wireshark 4.0'dan beri), aranan kelime **t�
 
 Emin değilsen geniş kaydet, sonra süz: kayda girmeyen paket geri gelmez.
 
-## <img src="../gorseller/rehber/baslik-nereden-yakala.svg" alt="Neyi görebilirsin?" width="100%">
+## <img src="../../gorseller/rehber/baslik-nereden-yakala.svg" alt="Neyi görebilirsin?" width="100%">
 
 - **Promiscuous mode:** kart normalde kendisine gelmeyen frame'leri atar; bu mod onları da Wireshark'a verir. Yine de switch başkasının trafiğini çoğunlukla senin portuna göndermez.
 - **Loopback:** bilgisayarın kendi kendine konuşması (`127.0.0.1`). Windows'ta Npcap ile gelen "Adapter for loopback traffic capture" arayüzünden yakalanır.
 
-| | <img src="../gorseller/rehber/span.svg" alt="SPAN"> | <img src="../gorseller/rehber/tap.svg" alt="Tap"> |
+| | <img src="../../gorseller/rehber/span.svg" alt="SPAN"> | <img src="../../gorseller/rehber/tap.svg" alt="Tap"> |
 | --- | --- | --- |
 | Nedir | Switch ayarı: bir portun kopyasını başka porta yollar | Kablonun arasına takılan fiziksel cihaz |
 | Artısı | Ek cihaz istemez, kesinti olmaz | Switch'ten bağımsız, daha eksiksiz kayıt |
 | Eksisi | Yoğunlukta paket düşebilir, bozuk frame'ler gelmeyebilir | Maliyet; takarken kısa kesinti |
 
-## <img src="../gorseller/rehber/baslik-cevapsiz-syn.svg" alt="Cevapsız SYN" width="100%">
+## <img src="../../gorseller/rehber/baslik-cevapsiz-syn.svg" alt="Cevapsız SYN" width="100%">
 
 SYN, TCP bağlantısını başlatan ilk pakettir. Cevap olarak SYN-ACK beklenir. Yalnız ilk SYN'leri görmek için:
 
@@ -53,13 +53,13 @@ Cevap yoksa istemci kaydında hep aynı şey görünür: tekrarlanan SYN. Ayırm
 | SYN gelmiş, SYN-ACK çıkmamış | Sunucuda |
 | SYN-ACK çıkmış, istemciye ulaşmamış | Dönüş yolunda kayboldu |
 
-## <img src="../gorseller/rehber/baslik-dosya-bicimi.svg" alt="Kayıt dosyası" width="100%">
+## <img src="../../gorseller/rehber/baslik-dosya-bicimi.svg" alt="Kayıt dosyası" width="100%">
 
 | Biçim | Fark |
 | --- | --- |
-| <img src="../gorseller/rehber/pcap.svg" alt="pcap"> | Eski ve sade; hemen her araç okur |
-| <img src="../gorseller/rehber/pcapng.svg" alt="pcapng"> | Wireshark'ın varsayılanı; birden çok arayüzü ve paket yorumlarını da saklar |
+| <img src="../../gorseller/rehber/pcap.svg" alt="pcap"> | Eski ve sade; hemen her araç okur |
+| <img src="../../gorseller/rehber/pcapng.svg" alt="pcapng"> | Wireshark'ın varsayılanı; birden çok arayüzü ve paket yorumlarını da saklar |
 
-## <img src="../gorseller/rehber/baslik-kisaca.svg" alt="Kısaca" width="100%">
+## <img src="../../gorseller/rehber/baslik-kisaca.svg" alt="Kısaca" width="100%">
 
 Capture filter neyin kaydedileceğini, display filter neyin gösterileceğini belirler. Bir paketi görmüyorsan önce filtreye, sonra yakalama noktasının o trafiği görüp görmediğine bak.

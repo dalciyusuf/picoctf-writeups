@@ -100,4 +100,4 @@ Komut bayrağı ekrana basar:
 
 `academy{...}`
 
-Araçların hepsini bir arada görmek istersen: [The Sleuth Kit rehberi](../rehberler/sleuth-kit.md)
+Araçların hepsini bir arada görmek istersen: [The Sleuth Kit rehberi](../rehberler/guvenlik/sleuth-kit.md)

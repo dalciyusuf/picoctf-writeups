@@ -44,28 +44,38 @@ Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://
 
 ## 📚 Rehberler
 
-### Güvenlik
+### <img src="gorseller/rehber/grup-linux.svg" alt="Linux" width="100%">
 
 | Rehber | Ne anlatır |
 | --- | --- |
-| [Dosyada yazı aramak](rehberler/dosyada-arama.md) | `file`, `strings`, `grep`, `exiftool` ve boş dönen aramalar |
-| [Linux'ta ilk adımlar](rehberler/linux-temelleri.md) | Program çalıştırmak, yardım okumak, `ssh` ve `nc`, arşiv açmak |
-| [Kodlama, şifreleme, hash](rehberler/kodlama-ve-hash.md) | Üçünün farkı, Base64, onaltılık, ROT13 |
-| [Python kodu okumak](rehberler/python-kodu-okumak.md) | Nereden başlanır, temel yapılar, hata mesajları |
-| [Buffer overflow](rehberler/buffer-overflow.md) | Taşma kavramı, sinyaller ve güvenli karşılıklar |
-| [The Sleuth Kit](rehberler/sleuth-kit.md) | Disk imajı inceleme araçları |
+| [Linux'ta ilk adımlar](rehberler/linux/linux-temelleri.md) | Program çalıştırmak, yardım okumak, `ssh` ve `nc`, arşiv açmak |
+| [Dosyada yazı aramak](rehberler/linux/dosyada-arama.md) | `file`, `strings`, `grep`, `exiftool` ve boş dönen aramalar |
 
-### Ağ
+### <img src="gorseller/rehber/grup-ag.svg" alt="Ağ" width="100%">
 
 | Rehber | Ne anlatır |
 | --- | --- |
-| [Switch ve MAC adresi](rehberler/switch-ve-mac.md) | Hedef MAC ve IP, switch'in öğrenmesi |
-| [Wireshark: yakalama ve filtre](rehberler/wireshark-filtreler.md) | İki filtre türü, yakalama noktaları, cevapsız SYN |
-| [Cisco IOS parolaları](rehberler/cisco-parolalar.md) | `enable secret`, parola saklama, kalıcı config |
+| [Switch ve MAC adresi](rehberler/ag/switch-ve-mac.md) | Hedef MAC ve IP, switch'in öğrenmesi |
+| [Wireshark: yakalama ve filtre](rehberler/ag/wireshark-filtreler.md) | İki filtre türü, yakalama noktaları, cevapsız SYN |
+| [Cisco IOS parolaları](rehberler/ag/cisco-parolalar.md) | `enable secret`, parola saklama, kalıcı config |
+
+### <img src="gorseller/rehber/grup-guvenlik.svg" alt="Güvenlik" width="100%">
+
+| Rehber | Ne anlatır |
+| --- | --- |
+| [Kodlama, şifreleme, hash](rehberler/guvenlik/kodlama-ve-hash.md) | Üçünün farkı, Base64, onaltılık, ROT13 |
+| [Buffer overflow](rehberler/guvenlik/buffer-overflow.md) | Taşma kavramı, sinyaller ve güvenli karşılıklar |
+| [The Sleuth Kit](rehberler/guvenlik/sleuth-kit.md) | Disk imajı inceleme araçları |
+
+### <img src="gorseller/rehber/grup-programlama.svg" alt="Programlama" width="100%">
+
+| Rehber | Ne anlatır |
+| --- | --- |
+| [Python kodu okumak](rehberler/programlama/python-kodu-okumak.md) | Nereden başlanır, temel yapılar, hata mesajları |
 
 ## 📁 Düzen
 
 - Her kategori bir klasör, her soru bir dosya: `forensics/soru-adi.md`
 - `gorseller/`: kapaklar, etiketler ve ekran görüntüleri
-- `rehberler/`: tek bir konuyu anlatan kısa rehberler
+- `rehberler/`: tek bir konuyu anlatan kısa rehberler, gruplara ayrılmış: `linux/`, `ag/`, `guvenlik/`, `programlama/`
 - `SABLON.md`: yazı şablonu
