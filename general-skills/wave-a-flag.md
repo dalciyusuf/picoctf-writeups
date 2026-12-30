@@ -33,10 +33,5 @@ chmod +x warm
 
 Yardım metninin içinde: `picoCTF{...}`
 
-## 🔴 Ben nerede takıldım?
-
-- Dosyayı `cat` ile açtım, anlamsız karakterler çıktı. Bu metin değil program, okumak değil çalıştırmak gerekiyor.
-- İzin vermeden çalıştırınca `permission denied` aldım.
-
 > [!TIP]
 > Kali'de `/` tuşunu bulamıyorsan klavye düzenini değiştir: `setxkbmap us`, Türkçeye dönmek için `setxkbmap tr`.

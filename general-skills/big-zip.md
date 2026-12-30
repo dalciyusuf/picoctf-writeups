@@ -48,10 +48,6 @@ Bayrak o satırın içinde:
 
 `academy{...}`
 
-## 🔴 Ben nerede takıldım?
-
-Klasörlerin içine tek tek bakamayacağımı görünce `grep`'in yardımını açtım, `-r`'yi orada buldum.
-
 ## 💡 Başka yol
 
 ```bash

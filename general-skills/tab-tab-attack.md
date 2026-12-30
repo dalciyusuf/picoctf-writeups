@@ -42,8 +42,3 @@ cd Almurbalarammi/Ashalmimilkala/Assurnabitashpi/Maelkashishi/Onnissiralis/Ularr
 ## 🚩 Adım 4: Bayrak
 
 Program çalışınca ekranda: `*ZAP!* academy{...}`
-
-## 🔴 Ben nerede takıldım?
-
-- Zip'in içine `cd` ile girmeye çalıştım. Zip klasör değil, önce açmak gerekiyor.
-- `./` neden lazım, oturmamıştı. Sadece adını yazarsan Linux onu `ls` gibi hazır bir komut sanıp sistemde arar. `./` "bu klasördeki dosyayı çalıştır" demek.

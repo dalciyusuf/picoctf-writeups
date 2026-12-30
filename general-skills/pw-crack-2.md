@@ -30,10 +30,6 @@ Sayıların yerine `0x..` koydum, sen kendi dosyanda gerçeklerini göreceksin.
 
 Yani parola 4 karakter.
 
-## 🔴 Ben nerede takıldım?
-
-Sayıları düz onluk sandım, ASCII tablosunda o sıradaki karakterlere bakacaktım. Baştaki `0x` onaltılık demekmiş.
-
 ## 🟡 Adım 2: Parolayı çevir
 
 [CyberChef](https://gchq.github.io/CyberChef/)'i aç ve **From Hex** işlemini kullan. `0x`'leri at, dört sayıyı aralarında boşluk bırakarak birden yaz. Dört karakter tek seferde çıkar.

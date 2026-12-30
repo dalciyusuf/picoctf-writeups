@@ -22,14 +22,5 @@ Recipe alanına sırayla ekle:
 
 **Output**'taki sayıyı süslü parantezin içine yaz: `picoCTF{...}`
 
-## 🔴 Ben nerede takıldım?
-
-`0x`'i silmediğim için hata aldım. `0x` sayının parçası değil, sadece "bu sayı onaltılık" demek.
-
-```diff
-- 0x<sayı>
-+ <sayı>
-```
-
 > [!TIP]
 > Terminalde tek satır, burada `0x` kalıyor: `echo $((0x<sayı>))`

@@ -23,14 +23,5 @@ Recipe alanına **From Base64** ekle. Çıktıda okunur bir metin görmen lazım
 
 Çıkan metni süslü parantezin içine yaz: `picoCTF{...}`
 
-## 🔴 Ben nerede takıldım?
-
-İlk seferde çıktının sonunda `==` gördüm. Metni çözmek yerine bir daha kodlamışım.
-
-```diff
-- To Base64
-+ From Base64
-```
-
 > [!TIP]
 > Hangi kodlama olduğunu bilmiyorsan **Magic** işlemini ekle, tahmin ediyor. Terminalde: `echo "<metin>" | base64 -d`

@@ -70,14 +70,6 @@ Girdiğin anahtar bayrağın kendisi:
 
 `academy{...}`
 
-## 🔴 Ben nerede takıldım?
-
-Önce `xxxxxxxx`'i gerçek değer sandım, meğer yer tutucuymuş.
-
-Hash'i alırken kullanıcı adını iki t ile yanlış yazdım, bambaşka bir hash çıktı. Tek harf değişince hash'in tamamı değişiyor.
-
-0'dan saymayı da bir kere karıştırdım.
-
 ## 💡 Aklında kalsın
 
 Program anahtarı kontrol etmek için hesabı kendi içinde yapıyorsa, kodu okuyan o hesabı tekrar edip anahtarı üretebilir.

@@ -23,14 +23,5 @@ nc <sunucu> 44819
 
 Bağlanınca sunucu kendisi gönderiyor: `picoCTF{...}`
 
-## 🔴 Ben nerede takıldım?
-
-SSH'teki gibi portu `-p` ile vermeye kalktım. Netcat'te hedef port düz yazılıyor.
-
-```diff
-- nc <sunucu> -p 44819
-+ nc <sunucu> 44819
-```
-
 > [!TIP]
 > **SSH'ten farkı:** SSH giriş ister, şifreler ve karşıda terminal açar. Netcat porta düz bağlanır; giriş de şifreleme de yok.

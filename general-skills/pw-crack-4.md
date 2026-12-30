@@ -50,23 +50,3 @@ python3 level4.py
 Bayrak ekranda:
 
 `academy{...}`
-
-## 🔴 Ben nerede takıldım?
-
-Bu sefer döngüyü kendim yazdım, iki hata aldım.
-
-İlki `SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?`. Tek `=` değer atar, `==` ise eşit mi diye sorar.
-
-```diff
-- if hash_pw(parola) = correct_pw_hash:
-+ if hash_pw(parola) == correct_pw_hash:
-```
-
-İkincisi `NameError: name 'correct_hw_hash' is not defined. Did you mean: 'correct_pw_hash'?`. Değişken adını yanlış yazmışım.
-
-```diff
-- correct_hw_hash
-+ correct_pw_hash
-```
-
-Python hatanın satırını ve doğrusunu kendisi söylüyor, hatanın son satırını okumak yetti.

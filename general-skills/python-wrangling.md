@@ -47,21 +47,3 @@ python3 ende.py -d flag.txt.en
 Bayrak ekranda:
 
 `academy{...}`
-
-## 🔴 Ben nerede takıldım?
-
-Önce `./ende.py` yazdım, izin hatası verdi. İzin vereyim derken `chmod`'da sırayı ters yazdım:
-
-```diff
-- chmod ./ende/py +x
-+ chmod +x ende.py
-```
-
-Sonradan anladım ki `python3 ende.py` ile çalıştırınca izne hiç gerek yokmuş.
-
-Bir de `-d`'den sonra `password.txt` yazdım, `InvalidToken` hatası geldi. O dosya zaten düz metin, şifreli olan `flag.txt.en`:
-
-```diff
-- python3 ende.py -d password.txt
-+ python3 ende.py -d flag.txt.en
-```

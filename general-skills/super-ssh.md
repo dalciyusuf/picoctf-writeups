@@ -27,14 +27,5 @@ ssh ctf-player@chatelaine.cylabacademy.net -p 45749
 
 Bağlanınca ekranda: `picoCTF{...}`
 
-## 🔴 Ben nerede takıldım?
-
-`@` yerine boşluk bırakmışım. O zaman SSH `ctf-player`'ı sunucu adı sanıyor.
-
-```diff
-- ssh ctf-player chatelaine.cylabacademy.net -p 45749
-+ ssh ctf-player@chatelaine.cylabacademy.net -p 45749
-```
-
 > [!TIP]
 > `@` yazamıyorsan kullanıcı adını `-l` ile ver: `ssh -l ctf-player <sunucu> -p <port>`

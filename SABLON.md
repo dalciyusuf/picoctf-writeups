@@ -9,7 +9,7 @@
 
 ## 🔴 Adım 1: İlk deneme
 
-<!-- Kısa yaz, arkadaşına anlatır gibi. Okuyan adım adım son adıma kadar gelsin, bayrağı kendi görsün. Takıldıysan yanlışı ve doğrusunu diff bloğunda göster. Ekran görüntüsü: ![açıklama](../gorseller/soru-adi-1.png), bayrak görünmesin. -->
+<!-- Kısa yaz, arkadaşına anlatır gibi. Okuyan adım adım son adıma kadar gelsin, bayrağı kendi görsün. "Nerede takıldım" bölümü yok. Ekran görüntüsü: ![açıklama](../gorseller/soru-adi-1.png), bayrak görünmesin. -->
 
 ## 🟢 Adım 2: Çözüm
 

@@ -44,15 +44,6 @@ Birleştirince bayrak çıkıyor:
 
 `academy{...}`
 
-## 🔴 Ben nerede takıldım?
-
-Önce resmin metadatasında arayacağımı düşündüm. `grep academy` boş dönünce `grep text` denedim, yalnız son parça geldi. Öbürlerini gözle buldum. `academy` harf harf ayrı satırlarda olduğu için ilk bakışta göremedim.
-
-```diff
-- grep text drawing.flag.svg
-+ grep tspan drawing.flag.svg
-```
-
 ## 💡 Yazı resimde neden görünmüyor?
 
 Yazının stilinde iki şey var:

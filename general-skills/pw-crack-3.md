@@ -71,12 +71,6 @@ Bayrak ekranda:
 
 `academy{...}`
 
-## 🔴 Ben nerede takıldım?
-
-Önce şifreli dosyaya `cat` ve `strings` attım, okunur bir şey çıkmadı. Okunacak dosya `level3.py` imiş.
-
-Hash'i kendim hesaplamam gerekiyor sandım, meğer kodda hazır fonksiyon varmış. Döngünün mantığını kurdum ama koda dökerken yardım aldım.
-
 ## 💡 Başka yol
 
 Yalnız 7 parola olduğu için `python3 level3.py`'yi her seferinde çalıştırıp sırayla elle de deneyebilirsin.

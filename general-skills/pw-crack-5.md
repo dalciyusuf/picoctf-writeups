@@ -66,14 +66,3 @@ python3 level5.py
 Bayrak ekranda:
 
 `academy{...}`
-
-## 🔴 Ben nerede takıldım?
-
-Dosyayı okumak için `read` yazmıştım. Dosyayı `open` açıyor, adı da tırnak içinde yazılıyor.
-
-```diff
-- k = read(dictionary.txt)
-+ k = open('dictionary.txt')
-```
-
-Satır sonu işaretini bilmiyordum, `strip()`'i burada öğrendim. Kodun tamamını toparlarken yardım aldım.
