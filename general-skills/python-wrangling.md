@@ -48,7 +48,7 @@ Bayrak ekranda:
 
 `academy{...}`
 
-## 🤦 Ben nerede takıldım?
+## 🔴 Ben nerede takıldım?
 
 Önce `./ende.py` yazdım, izin hatası verdi. İzin vereyim derken `chmod`'da sırayı ters yazdım:
 
