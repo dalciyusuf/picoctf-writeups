@@ -8,30 +8,28 @@ Kali'de çoğunlukla hazır gelir. Yoksa:
 sudo apt install sleuthkit
 ```
 
-## Beş kavram
+## <img src="../gorseller/rehber/baslik-kavramlar.svg" alt="Beş kavram" width="100%">
 
-**Disk imajı:** bir diskin birebir kopyası, tek bir dosya olarak durur.
+| Kavram | Anlamı |
+| --- | --- |
+| <img src="../gorseller/rehber/disk-imaji.svg" alt="Disk imajı"> | Bir diskin birebir kopyası, tek bir dosya olarak durur. |
+| <img src="../gorseller/rehber/bolum.svg" alt="Bölüm"> | Diskin ayrılmış parçası. |
+| <img src="../gorseller/rehber/sektor.svg" alt="Sektör"> | Diskteki en küçük okuma birimi, çoğunlukla 512 bayt. |
+| <img src="../gorseller/rehber/offset.svg" alt="Offset"> | Bir bölümün imajın kaçıncı sektöründe başladığı. |
+| <img src="../gorseller/rehber/inode.svg" alt="Inode"> | Dosyanın numarası; araçlar dosyayı adıyla değil bununla açar (her dosya sisteminde adı farklıdır, Sleuth Kit hepsine inode der). |
 
-**Bölüm:** diskin ayrılmış parçası.
-
-**Sektör:** diskteki en küçük okuma birimi, çoğunlukla 512 bayt.
-
-**Offset:** bir bölümün imajın kaçıncı sektöründe başladığı.
-
-**Inode:** dosyanın numarası; araçlar dosyayı adıyla değil bununla açar (her dosya sisteminde adı farklıdır, Sleuth Kit hepsine inode der).
-
-## Araçlar
+## <img src="../gorseller/rehber/baslik-araclar.svg" alt="Araçlar" width="100%">
 
 | Araç | Ne yapar |
 | --- | --- |
-| `mmls` | Bölümleri gösterir |
-| `fls` | Dosya ve klasörleri listeler |
-| `icat` | Numarası verilen dosyayı okur |
-| `srch_strings` | İmajdaki okunabilir yazıları çıkarır |
-| `fsstat` | Dosya sisteminin bilgilerini gösterir |
-| `istat` | Tek bir numaranın ayrıntılarını (boyut, tarihler) gösterir |
+| <img src="../gorseller/rehber/mmls.svg" alt="mmls"> | Bölümleri gösterir |
+| <img src="../gorseller/rehber/fls.svg" alt="fls"> | Dosya ve klasörleri listeler |
+| <img src="../gorseller/rehber/icat.svg" alt="icat"> | Numarası verilen dosyayı okur |
+| <img src="../gorseller/rehber/srch_strings.svg" alt="srch_strings"> | İmajdaki okunabilir yazıları çıkarır |
+| <img src="../gorseller/rehber/fsstat.svg" alt="fsstat"> | Dosya sisteminin bilgilerini gösterir |
+| <img src="../gorseller/rehber/istat.svg" alt="istat"> | Tek bir numaranın ayrıntılarını (boyut, tarihler) gösterir |
 
-## Komut kalıbı
+## <img src="../gorseller/rehber/baslik-kalip.svg" alt="Komut kalıbı" width="100%">
 
 ```text
 araç   seçenekler        imaj       numara
@@ -40,12 +38,22 @@ icat   -o <başlangıç>    disk.img   <numara>
 
 Üç soru gibi düşün: **nasıl** okuyayım, **hangi diske** bakayım, **neyi** istiyorum.
 
-## Adım adım
+## <img src="../gorseller/rehber/baslik-adimlar.svg" alt="Adım adım" width="100%">
 
 ```mermaid
 flowchart LR
     A[disk.img] --> B[mmls<br>bölüm nerede] --> C[fls<br>dosyanın numarası] --> D[icat<br>dosyayı oku]
+    classDef imaj fill:#8A0D22,stroke:#8A0D22,color:#ffffff
+    classDef mmls fill:#6D4AFF,stroke:#6D4AFF,color:#ffffff
+    classDef fls fill:#1D6FE0,stroke:#1D6FE0,color:#ffffff
+    classDef icat fill:#0F7B63,stroke:#0F7B63,color:#ffffff
+    class A imaj
+    class B mmls
+    class C fls
+    class D icat
 ```
+
+### 1. İmajı aç
 
 İmaj `.gz` ile sıkıştırılmışsa önce aç:
 
@@ -53,17 +61,23 @@ flowchart LR
 gzip -d disk.img.gz
 ```
 
+### 2. <img src="../gorseller/rehber/mmls.svg" alt="mmls"> Bölümü bul
+
 Bölümleri listele ve istediğin bölümün `Start` değerini not al:
 
 ```bash
 mmls disk.img
 ```
 
+### 3. <img src="../gorseller/rehber/fls.svg" alt="fls"> Dosyayı bul
+
 Dosyayı adıyla ara (`-r` alt klasörlere de iner):
 
 ```bash
 fls -r -o <başlangıç> disk.img | grep rapor.txt
 ```
+
+### 4. <img src="../gorseller/rehber/icat.svg" alt="icat"> Dosyayı oku
 
 Bulduğun numarayla oku. İstersen `>` ile dışarı kaydet:
 
@@ -72,13 +86,13 @@ icat -o <başlangıç> disk.img <numara>
 icat -o <başlangıç> disk.img <numara> > rapor.txt
 ```
 
-Dosya adı bilmiyorsan, imajın tamamında bir kelime arayabilirsin:
+<img src="../gorseller/rehber/srch_strings.svg" alt="srch_strings"> Dosya adı bilmiyorsan, imajın tamamında bir kelime arayabilirsin:
 
 ```bash
 srch_strings disk.img | grep kelime
 ```
 
-## `fls` çıktısını okumak
+## <img src="../gorseller/rehber/baslik-cikti.svg" alt="fls çıktısını okumak" width="100%">
 
 ```text
 d/d 11:      belgeler
@@ -98,12 +112,14 @@ V/V 25:      $OrphanFiles
 
 Bir klasörün içine bakmak için numarasını sona yaz: `fls -o <başlangıç> disk.img 11`
 
-## Sık hatalar
+## <img src="../gorseller/rehber/baslik-hatalar.svg" alt="Sık hatalar" width="100%">
 
-**`Cannot determine file system type`:** `-o` eksik ya da yanlış. `mmls` ile `Start` değerine tekrar bak.
+> [!WARNING]
+> **`Cannot determine file system type`:** `-o` eksik ya da yanlış. `mmls` ile `Start` değerine tekrar bak.
 
 **İmaja `cd` ile girmeye çalışmak:** imaj klasör değil, dosyadır. İçini `fls` ile gezersin.
 
 **`.gz` dosyasında arama yapmak:** sıkıştırılmış dosyada yazılar görünmez, önce aç.
 
-**`binary file matches`:** `grep` kelimeyi buldu ama dosya ikili olduğu için satırı basmadı. `grep -a` kullan ya da `srch_strings` çıktısında ara.
+> [!TIP]
+> **`binary file matches`:** `grep` kelimeyi buldu ama dosya ikili olduğu için satırı basmadı. `grep -a` kullan ya da `srch_strings` çıktısında ara.
