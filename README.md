@@ -7,7 +7,7 @@
 
 ## 🚩 Çözülenler
 
-Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://learn.cylabacademy.org/learning-paths/18), 24 sorunun hepsi tamam. Şu an "[Forensics in CTF's](https://learn.cylabacademy.org/learning-paths/16)" yolundayım, 13 sorudan 6'sı tamam.
+Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://learn.cylabacademy.org/learning-paths/18), 24 sorunun hepsi tamam. Şu an "[Forensics in CTF's](https://learn.cylabacademy.org/learning-paths/16)" yolundayım, 13 sorudan 7'si tamam.
 
 | Soru | Kategori | Zorluk | Yazı |
 | --- | --- | --- | :---: |
@@ -40,6 +40,7 @@ Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://
 | **[Sleuthkit Intro](https://learn.cylabacademy.org/library/301)** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/medium.svg" alt="Medium"> | [Oku](forensics/sleuthkit-intro.md) |
 | **[Disk, disk, sleuth!](https://learn.cylabacademy.org/library/113)** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/medium.svg" alt="Medium"> | [Oku](forensics/disk-disk-sleuth.md) |
 | **[Disk, disk, sleuth! II](https://learn.cylabacademy.org/library/137)** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/medium.svg" alt="Medium"> | [Oku](forensics/disk-disk-sleuth-2.md) |
+| **[Sleuthkit Apprentice](https://learn.cylabacademy.org/library/300)** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/medium.svg" alt="Medium"> | [Oku](forensics/sleuthkit-apprentice.md) |
 
 ## 📚 Rehberler
 
