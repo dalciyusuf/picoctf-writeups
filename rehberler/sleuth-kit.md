@@ -105,12 +105,27 @@ V/V 25:      $OrphanFiles
 | --- | --- |
 | `d/d` | Klasör |
 | `r/r` | Normal dosya |
+| `l/l` | Link (kısayol) |
 | `12` | Inode numarası |
 | `+` | Bir klasör içeride (`++` iki klasör içeride) |
 | `*` | Silinmiş girdi |
 | `$OrphanFiles` | Silinmiş, adı artık bir klasöre bağlı olmayan dosyalar. Gerçek bir klasör değil, aracın gösterdiği sanal bir yer |
 
 Bir klasörün içine bakmak için numarasını sona yaz: `fls -o <başlangıç> disk.img 11`
+
+## <img src="../gorseller/rehber/baslik-bolumler.svg" alt="Hangi bölüm hangisi?" width="100%">
+
+`mmls` birden fazla bölüme aynı adı, `Linux (0x83)`, verebilir. Farkı içindeki dosya adlarından anlarsın:
+
+```bash
+fls -o <başlangıç> disk.img
+```
+
+| Bölüm | Nasıl anlarsın | Ne işe yarar |
+| --- | --- | --- |
+| <img src="../gorseller/rehber/boot.svg" alt="Boot"> | `vmlinuz` (çekirdek), `initramfs` (açılıştaki geçici sistem), `extlinux.conf`, `ldlinux.sys` ya da `grub` (başlatıcı) görürsün; `home`, `root`, `etc` yoktur | Bilgisayarı açan dosyalar |
+| <img src="../gorseller/rehber/kok.svg" alt="Kök"> | `home`, `root`, `etc`, `usr`, `var` görürsün | Asıl sistem. Aradığın dosya çoğunlukla burada |
+| <img src="../gorseller/rehber/swap.svg" alt="Swap"> | `mmls` onu `Linux Swap / Solaris x86 (0x82)` diye gösterir; dosya sistemi olmadığı için `fls` okuyamaz | RAM dolunca kullanılan alan. İçinde yazı `srch_strings` ile aranabilir |
 
 ## <img src="../gorseller/rehber/baslik-hatalar.svg" alt="Sık hatalar" width="100%">
 
