@@ -7,7 +7,7 @@
 
 ## 🚩 Çözülenler
 
-Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://learn.cylabacademy.org/learning-paths/18), 24 sorudan 22'si tamam. Sıradaki soru: **keygenme-py**.
+Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://learn.cylabacademy.org/learning-paths/18), 24 sorudan 23'ü tamam. Sıradaki soru: **buffer overflow 0**.
 
 | Soru | Kategori | Zorluk | Yazı |
 | --- | --- | --- | :---: |
@@ -33,6 +33,7 @@ Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://
 | **[Enhance!](https://learn.cylabacademy.org/library/265)** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/medium.svg" alt="Medium"> | [Oku](forensics/enhance.md) |
 | **[Big Zip](https://learn.cylabacademy.org/library/322)** | <img src="gorseller/etiket/general-skills.svg" alt="General Skills"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Oku](general-skills/big-zip.md) |
 | **[vault-door-training](https://learn.cylabacademy.org/library/7)** | <img src="gorseller/etiket/reverse-engineering.svg" alt="Reverse Engineering"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Oku](reverse-engineering/vault-door-training.md) |
+| **[keygenme-py](https://learn.cylabacademy.org/library/121)** | <img src="gorseller/etiket/reverse-engineering.svg" alt="Reverse Engineering"> | <img src="gorseller/etiket/medium.svg" alt="Medium"> | [Oku](reverse-engineering/keygenme-py.md) |
 
 ## 📁 Düzen
 
