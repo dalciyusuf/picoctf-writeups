@@ -7,7 +7,7 @@
 
 ## 🚩 Çözülenler
 
-Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://learn.cylabacademy.org/learning-paths/18), 24 sorudan 18'i tamam. Sıradaki soru: **PW Crack 5**.
+Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://learn.cylabacademy.org/learning-paths/18), 24 sorudan 19'u tamam. Sıradaki soru: **Enhance!**
 
 | Soru | Kategori | Zorluk | Yazı |
 | --- | --- | --- | :---: |
@@ -29,6 +29,7 @@ Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://
 | **[PW Crack 2](https://learn.cylabacademy.org/library/246)** | <img src="gorseller/etiket/general-skills.svg" alt="General Skills"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Oku](general-skills/pw-crack-2.md) |
 | **[PW Crack 3](https://learn.cylabacademy.org/library/247)** | <img src="gorseller/etiket/general-skills.svg" alt="General Skills"> | <img src="gorseller/etiket/medium.svg" alt="Medium"> | [Oku](general-skills/pw-crack-3.md) |
 | **[PW Crack 4](https://learn.cylabacademy.org/library/248)** | <img src="gorseller/etiket/general-skills.svg" alt="General Skills"> | <img src="gorseller/etiket/medium.svg" alt="Medium"> | [Oku](general-skills/pw-crack-4.md) |
+| **[PW Crack 5](https://learn.cylabacademy.org/library/249)** | <img src="gorseller/etiket/general-skills.svg" alt="General Skills"> | <img src="gorseller/etiket/medium.svg" alt="Medium"> | [Oku](general-skills/pw-crack-5.md) |
 | **[RED](https://learn.cylabacademy.org/library/460)** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Medium](https://medium.com/@dalciyusuf/red-picoctf-tr-1aa4e317420b) |
 | **[CanYouSee](https://learn.cylabacademy.org/library/408)** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Medium](https://medium.com/@dalciyusuf/canyousee-picoctf-dd3951eafc79) |
 
