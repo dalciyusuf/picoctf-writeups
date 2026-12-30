@@ -41,8 +41,13 @@ Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://
 | **[Disk, disk, sleuth!](https://learn.cylabacademy.org/library/113)** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/medium.svg" alt="Medium"> | [Oku](forensics/disk-disk-sleuth.md) |
 | **[Disk, disk, sleuth! II](https://learn.cylabacademy.org/library/137)** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/medium.svg" alt="Medium"> | [Oku](forensics/disk-disk-sleuth-2.md) |
 
+## 📚 Rehberler
+
+- [The Sleuth Kit: disk imajı inceleme araçları](rehberler/sleuth-kit.md)
+
 ## 📁 Düzen
 
 - Her kategori bir klasör, her soru bir dosya: `forensics/soru-adi.md`
 - `gorseller/`: kapaklar, etiketler ve ekran görüntüleri
+- `rehberler/`: tek bir aracı anlatan kısa rehberler
 - `SABLON.md`: yazı şablonu
