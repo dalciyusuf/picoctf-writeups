@@ -7,7 +7,7 @@
 
 ## 🚩 Çözülenler
 
-Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://learn.cylabacademy.org/learning-paths/18), 24 sorunun hepsi tamam. Şu an "[Forensics in CTF's](https://learn.cylabacademy.org/learning-paths/16)" yolundayım, 13 sorudan 3'ü tamam.
+Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://learn.cylabacademy.org/learning-paths/18), 24 sorunun hepsi tamam. Şu an "[Forensics in CTF's](https://learn.cylabacademy.org/learning-paths/16)" yolundayım, 13 sorudan 4'ü tamam.
 
 | Soru | Kategori | Zorluk | Yazı |
 | --- | --- | --- | :---: |
@@ -37,6 +37,7 @@ Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://
 | **[buffer overflow 0](https://learn.cylabacademy.org/library/257)** | <img src="gorseller/etiket/binary-exploitation.svg" alt="Binary Exploitation"> | <img src="gorseller/etiket/medium.svg" alt="Medium"> | [Oku](binary-exploitation/buffer-overflow-0.md) |
 | **[information](https://learn.cylabacademy.org/library/186)** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Oku](forensics/information.md) |
 | **[Glory of the Garden](https://learn.cylabacademy.org/library/44)** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Oku](forensics/glory-of-the-garden.md) |
+| **[Sleuthkit Intro](https://learn.cylabacademy.org/library/301)** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/medium.svg" alt="Medium"> | [Oku](forensics/sleuthkit-intro.md) |
 
 ## 📁 Düzen
 
