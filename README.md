@@ -7,7 +7,7 @@
 
 ## 🚩 Çözülenler
 
-Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://learn.cylabacademy.org/learning-paths/18), 24 sorudan 23'ü tamam. Sıradaki soru: **buffer overflow 0**.
+Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://learn.cylabacademy.org/learning-paths/18), 24 sorunun hepsi tamam.
 
 | Soru | Kategori | Zorluk | Yazı |
 | --- | --- | --- | :---: |
@@ -34,6 +34,7 @@ Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://
 | **[Big Zip](https://learn.cylabacademy.org/library/322)** | <img src="gorseller/etiket/general-skills.svg" alt="General Skills"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Oku](general-skills/big-zip.md) |
 | **[vault-door-training](https://learn.cylabacademy.org/library/7)** | <img src="gorseller/etiket/reverse-engineering.svg" alt="Reverse Engineering"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Oku](reverse-engineering/vault-door-training.md) |
 | **[keygenme-py](https://learn.cylabacademy.org/library/121)** | <img src="gorseller/etiket/reverse-engineering.svg" alt="Reverse Engineering"> | <img src="gorseller/etiket/medium.svg" alt="Medium"> | [Oku](reverse-engineering/keygenme-py.md) |
+| **[buffer overflow 0](https://learn.cylabacademy.org/library/257)** | <img src="gorseller/etiket/binary-exploitation.svg" alt="Binary Exploitation"> | <img src="gorseller/etiket/medium.svg" alt="Medium"> | [Oku](binary-exploitation/buffer-overflow-0.md) |
 
 ## 📁 Düzen
 
