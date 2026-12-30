@@ -44,11 +44,28 @@ Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://
 
 ## 📚 Rehberler
 
-- [The Sleuth Kit: disk imajı inceleme araçları](rehberler/sleuth-kit.md)
+### Güvenlik
+
+| Rehber | Ne anlatır |
+| --- | --- |
+| [Dosyada yazı aramak](rehberler/dosyada-arama.md) | `file`, `strings`, `grep`, `exiftool` ve boş dönen aramalar |
+| [Linux'ta ilk adımlar](rehberler/linux-temelleri.md) | Program çalıştırmak, yardım okumak, `ssh` ve `nc`, arşiv açmak |
+| [Kodlama, şifreleme, hash](rehberler/kodlama-ve-hash.md) | Üçünün farkı, Base64, onaltılık, ROT13 |
+| [Python kodu okumak](rehberler/python-kodu-okumak.md) | Nereden başlanır, temel yapılar, hata mesajları |
+| [Buffer overflow](rehberler/buffer-overflow.md) | Taşma kavramı, sinyaller ve güvenli karşılıklar |
+| [The Sleuth Kit](rehberler/sleuth-kit.md) | Disk imajı inceleme araçları |
+
+### Ağ
+
+| Rehber | Ne anlatır |
+| --- | --- |
+| [Switch ve MAC adresi](rehberler/switch-ve-mac.md) | Hedef MAC ve IP, switch'in öğrenmesi |
+| [Wireshark: yakalama ve filtre](rehberler/wireshark-filtreler.md) | İki filtre türü, yakalama noktaları, cevapsız SYN |
+| [Cisco IOS parolaları](rehberler/cisco-parolalar.md) | `enable secret`, parola saklama, kalıcı config |
 
 ## 📁 Düzen
 
 - Her kategori bir klasör, her soru bir dosya: `forensics/soru-adi.md`
 - `gorseller/`: kapaklar, etiketler ve ekran görüntüleri
-- `rehberler/`: tek bir aracı anlatan kısa rehberler
+- `rehberler/`: tek bir konuyu anlatan kısa rehberler
 - `SABLON.md`: yazı şablonu
