@@ -7,7 +7,7 @@
 
 ## 🚩 Çözülenler
 
-Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://learn.cylabacademy.org/learning-paths/18), 24 sorudan 11'i tamam. Sıradaki soru: **First Grep**.
+Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://learn.cylabacademy.org/learning-paths/18), 24 sorudan 13'ü tamam. Sıradaki soru: **Python Wrangling**.
 
 | Soru | Kategori | Zorluk | Yazı |
 | --- | --- | --- | :---: |
@@ -22,6 +22,8 @@ Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://
 | **[Tab, Tab, Attack](https://learn.cylabacademy.org/library/176)** | <img src="gorseller/etiket/general-skills.svg" alt="General Skills"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Oku](general-skills/tab-tab-attack.md) |
 | **[Insp3ct0r](https://learn.cylabacademy.org/library/18)** | <img src="gorseller/etiket/web-exploitation.svg" alt="Web Exploitation"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Oku](web-exploitation/insp3ct0r.md) |
 | **[strings it](https://learn.cylabacademy.org/library/37)** | <img src="gorseller/etiket/general-skills.svg" alt="General Skills"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Oku](general-skills/strings-it.md) |
+| **[First Grep](https://learn.cylabacademy.org/library/85)** | <img src="gorseller/etiket/general-skills.svg" alt="General Skills"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Oku](general-skills/first-grep.md) |
+| **[where are the robots](https://learn.cylabacademy.org/library/4)** | <img src="gorseller/etiket/web-exploitation.svg" alt="Web Exploitation"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Oku](web-exploitation/where-are-the-robots.md) |
 | **[RED](https://learn.cylabacademy.org/library/460)** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Medium](https://medium.com/@dalciyusuf/red-picoctf-tr-1aa4e317420b) |
 | **[CanYouSee](https://learn.cylabacademy.org/library/408)** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Medium](https://medium.com/@dalciyusuf/canyousee-picoctf-dd3951eafc79) |
 
