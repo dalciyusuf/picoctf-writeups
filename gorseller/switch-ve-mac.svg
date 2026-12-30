@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-label="Switch ve MAC adresi">
+<rect width="1000" height="240" rx="18" fill="#C3A1C9"/>
+<g transform="translate(852 120)" fill="none" stroke="#8A0D22" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><rect x="-70" y="-26" width="140" height="52" rx="12"/><path d="M-44 0 H-40 M-16 0 H-12 M12 0 H16 M40 0 H44 M-42 26 V62 M42 26 V62 M0 -26 V-62"/></g>
+<g font-family="Segoe UI,Helvetica,Arial,sans-serif" fill="#2A1230"><text x="56" y="78" font-size="22" font-weight="600" fill="#8A0D22">Rehber</text><text x="54" y="138" font-size="56" font-weight="800">Switch ve MAC adresi</text><text x="56" y="180" font-size="22">Frame hangi adrese, hangi porttan gider</text></g></svg>
