@@ -7,7 +7,7 @@
 
 ## 🚩 Çözülenler
 
-Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://learn.cylabacademy.org/learning-paths/18), 24 sorunun hepsi tamam. Şu an "[Forensics in CTF's](https://learn.cylabacademy.org/learning-paths/16)" yolundayım, 13 sorudan 12'si tamam.
+Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://learn.cylabacademy.org/learning-paths/18), 24 sorunun hepsi tamam. Ardından [Forensics in CTF's](https://learn.cylabacademy.org/learning-paths/16), 13 sorunun hepsi tamam.
 
 | Soru | Kategori | Zorluk | Yazı |
 | --- | --- | --- | :---: |
@@ -46,6 +46,7 @@ Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://
 | **[What Lies Within](https://learn.cylabacademy.org/library/74)** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/medium.svg" alt="Medium"> | [Oku](forensics/what-lies-within.md) |
 | **[Packets Primer](https://learn.cylabacademy.org/library/286)** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/medium.svg" alt="Medium"> | [Oku](forensics/packets-primer.md) |
 | **[Wireshark doo dooo do doo...](https://learn.cylabacademy.org/library/115)** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/medium.svg" alt="Medium"> | [Oku](forensics/wireshark-doo-dooo-do-doo.md) |
+| **[Trivial Flag Transfer Protocol](https://learn.cylabacademy.org/library/103)** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/medium.svg" alt="Medium"> | [Oku](forensics/trivial-flag-transfer-protocol.md) |
 
 ## 📚 Rehberler
 
@@ -55,6 +56,7 @@ Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://
 | --- | --- |
 | [Linux'ta ilk adımlar](rehberler/linux/linux-temelleri.md) | Program çalıştırmak, yardım okumak, `ssh` ve `nc`, arşiv açmak |
 | [Dosyada yazı aramak](rehberler/linux/dosyada-arama.md) | `file`, `strings`, `grep`, `exiftool` ve boş dönen aramalar |
+| [Paketler](rehberler/linux/paketler.md) | `apt`, `dpkg -I`, `gem` ve `sudo` ile açılan programın dosyaları |
 
 ### <img src="gorseller/rehber/grup-ag.svg" alt="Ağ" width="100%">
 
@@ -62,6 +64,7 @@ Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://
 | --- | --- |
 | [Switch ve MAC adresi](rehberler/ag/switch-ve-mac.md) | Hedef MAC ve IP, switch'in öğrenmesi |
 | [Wireshark: yakalama ve filtre](rehberler/ag/wireshark-filtreler.md) | İki filtre türü, yakalama noktaları, cevapsız SYN |
+| [Wireshark'ta okumak](rehberler/ag/wireshark-okumak.md) | Follow Stream, Protocol Hierarchy, trafikten dosya çıkarmak |
 | [Cisco IOS parolaları](rehberler/ag/cisco-parolalar.md) | `enable secret`, parola saklama, kalıcı config |
 
 ### <img src="gorseller/rehber/grup-guvenlik.svg" alt="Güvenlik" width="100%">
@@ -71,6 +74,7 @@ Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://
 | [Kodlama, şifreleme, hash](rehberler/guvenlik/kodlama-ve-hash.md) | Üçünün farkı, Base64, onaltılık, ROT13 |
 | [Buffer overflow](rehberler/guvenlik/buffer-overflow.md) | Taşma kavramı, sinyaller ve güvenli karşılıklar |
 | [The Sleuth Kit](rehberler/guvenlik/sleuth-kit.md) | Disk imajı inceleme araçları |
+| [Resimde gizli veri](rehberler/guvenlik/gizli-veri.md) | LSB, `zsteg` ve `steghide` |
 
 ### <img src="gorseller/rehber/grup-programlama.svg" alt="Programlama" width="100%">
 
