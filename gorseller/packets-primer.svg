@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-label="Packets Primer">
+<defs><clipPath id="k"><rect width="1000" height="240" rx="18"/></clipPath></defs>
+<g clip-path="url(#k)"><rect width="1000" height="240" fill="#C3A1C9"/><path d="M600 240 L760 0 H1000 V240 Z" fill="#C41230"/>
+<g transform="translate(872 120.0)" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M-34 62 V-58"/><path d="M-34 -54 H44 L24 -24 L44 6 H-34 Z" fill="#fff"/></g></g>
+<g font-family="Segoe UI,Helvetica,Arial,sans-serif" fill="#2A1230"><text x="56" y="78.0" font-size="22" font-weight="600" fill="#8A0D22">picoCTF</text><text x="54" y="138.0" font-size="56" font-weight="800">Packets Primer</text><text x="56" y="180.0" font-size="22">Paketleri birleştirip okumak</text></g></svg>
