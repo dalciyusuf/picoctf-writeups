@@ -18,9 +18,24 @@ grep "parola" notlar.txt
 exiftool resim.jpg
 ```
 
+Klasördeki her dosyanın türünü tek seferde görmek için `file *` yaz. `*` "buradaki hepsi" demek.
+
 `|` (pipe), soldaki komutun çıktısını sağdaki komuta girdi olarak verir. Yukarıda `strings` yazıları çıkarır, `grep` aralarından süzer.
 
 <img src="../../gorseller/rehber/cat.svg" alt="cat"> neden yetmez? `cat` arama yapmaz, dosyanın tamamını ekrana döker. Uzun dosyada aradığın kaybolur, ikili dosyada anlamsız karakterler gelir.
+
+## <img src="../../gorseller/rehber/baslik-uzanti.svg" alt="Uzantı yalan söyleyebilir" width="100%">
+
+Uzantı yalnız isimdir. Gerçek türü dosyanın ilk baytları (magic bytes) söyler; `file` da oraya bakar.
+
+| Dosyanın başı | Gerçek türü |
+| --- | --- |
+| `PNG` ve biraz ileride `IHDR` | PNG resmi |
+| `ELF` | Linux programı |
+| `PK` | ZIP arşivi |
+| `%PDF` | PDF belgesi |
+
+**EXIF** (Exchangeable Image File Format), fotoğrafın içine gömülen bilgi standardıdır: kamera modeli, çekim tarihi, bazen GPS konumu. `exiftool` adı da buradan gelir. Fotoğraf paylaşmadan önce konum yazıyor mu diye bakmak iyi olur.
 
 ## <img src="../../gorseller/rehber/baslik-grep-secenek.svg" alt="grep ve seçenekleri" width="100%">
 
@@ -44,7 +59,7 @@ Boş çıktı, kelimenin yazdığın haliyle bulunmadığını söyler. Bilginin
 | --- | --- |
 | Harflerin büyüklüğü farklı | `grep -i` |
 | Kelime bölünmüş (araya etiket, boşluk, satır sonu girmiş) | Etraftaki yapıyı ara, dosyayı metin olarak oku |
-| Kodlanmış (ör. Base64) | Kodlanmış bloğu bulup çöz |
+| Kodlanmış (ör. Base64, ROT13) | Kelimenin kodlanmış hâlini ara ya da bloğu bulup çöz |
 | Sıkıştırılmış (`.gz`, `.zip`) | Önce aç, sonra ara |
 | Unicode (UTF-16): Latin harflerin arasına sıfır baytı girer | `strings -e l dosya \| grep kelime` |
 | Metin olarak değil, metadata alanında kodlu duruyor | `exiftool dosya` |
