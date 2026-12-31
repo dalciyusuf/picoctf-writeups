@@ -7,7 +7,7 @@
 
 ## 🚩 Çözülenler
 
-Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://learn.cylabacademy.org/learning-paths/18), 24 sorunun hepsi tamam. Şu an "[Forensics in CTF's](https://learn.cylabacademy.org/learning-paths/16)" yolundayım, 13 sorudan 9'u tamam.
+Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://learn.cylabacademy.org/learning-paths/18), 24 sorunun hepsi tamam. Şu an "[Forensics in CTF's](https://learn.cylabacademy.org/learning-paths/16)" yolundayım, 13 sorudan 10'u tamam.
 
 | Soru | Kategori | Zorluk | Yazı |
 | --- | --- | --- | :---: |
@@ -43,6 +43,7 @@ Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://
 | **[Sleuthkit Apprentice](https://learn.cylabacademy.org/library/300)** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/medium.svg" alt="Medium"> | [Oku](forensics/sleuthkit-apprentice.md) |
 | **[extensions](https://learn.cylabacademy.org/library/52)** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/medium.svg" alt="Medium"> | [Oku](forensics/extensions.md) |
 | **[St3g0](https://learn.cylabacademy.org/library/305)** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/medium.svg" alt="Medium"> | [Oku](forensics/st3g0.md) |
+| **[What Lies Within](https://learn.cylabacademy.org/library/74)** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/medium.svg" alt="Medium"> | [Oku](forensics/what-lies-within.md) |
 
 ## 📚 Rehberler
 
