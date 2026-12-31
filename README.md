@@ -7,7 +7,7 @@
 
 ## 🚩 Çözülenler
 
-Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://learn.cylabacademy.org/learning-paths/18), 24 sorunun hepsi tamam. Şu an "[Forensics in CTF's](https://learn.cylabacademy.org/learning-paths/16)" yolundayım, 13 sorudan 11'i tamam.
+Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://learn.cylabacademy.org/learning-paths/18), 24 sorunun hepsi tamam. Şu an "[Forensics in CTF's](https://learn.cylabacademy.org/learning-paths/16)" yolundayım, 13 sorudan 12'si tamam.
 
 | Soru | Kategori | Zorluk | Yazı |
 | --- | --- | --- | :---: |
@@ -45,6 +45,7 @@ Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://
 | **[St3g0](https://learn.cylabacademy.org/library/305)** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/medium.svg" alt="Medium"> | [Oku](forensics/st3g0.md) |
 | **[What Lies Within](https://learn.cylabacademy.org/library/74)** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/medium.svg" alt="Medium"> | [Oku](forensics/what-lies-within.md) |
 | **[Packets Primer](https://learn.cylabacademy.org/library/286)** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/medium.svg" alt="Medium"> | [Oku](forensics/packets-primer.md) |
+| **[Wireshark doo dooo do doo...](https://learn.cylabacademy.org/library/115)** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/medium.svg" alt="Medium"> | [Oku](forensics/wireshark-doo-dooo-do-doo.md) |
 
 ## 📚 Rehberler
 
