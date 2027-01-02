@@ -50,6 +50,8 @@ Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://
 | **[Nice netcat...](https://learn.cylabacademy.org/library/156)** | <img src="gorseller/etiket/general-skills.svg" alt="General Skills"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Oku](general-skills/nice-netcat.md) |
 | **[First Find](https://learn.cylabacademy.org/library/320)** | <img src="gorseller/etiket/general-skills.svg" alt="General Skills"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Oku](general-skills/first-find.md) |
 | **[Magikarp Ground Mission](https://learn.cylabacademy.org/library/189)** | <img src="gorseller/etiket/general-skills.svg" alt="General Skills"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Oku](general-skills/magikarp-ground-mission.md) |
+| **[Static ain't always noise](https://learn.cylabacademy.org/library/163)** | <img src="gorseller/etiket/general-skills.svg" alt="General Skills"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Oku](general-skills/static-aint-always-noise.md) |
+| **[plumbing](https://learn.cylabacademy.org/library/48)** | <img src="gorseller/etiket/general-skills.svg" alt="General Skills"> | <img src="gorseller/etiket/medium.svg" alt="Medium"> | [Oku](general-skills/plumbing.md) |
 
 ## 📚 Rehberler
 
