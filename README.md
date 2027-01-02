@@ -7,7 +7,7 @@
 
 ## 🚩 Çözülenler
 
-Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://learn.cylabacademy.org/learning-paths/18), 24 sorunun hepsi tamam. Ardından [Forensics in CTF's](https://learn.cylabacademy.org/learning-paths/16), 13 sorunun hepsi tamam.
+Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://learn.cylabacademy.org/learning-paths/18), 24 sorunun hepsi tamam. Ardından [Forensics in CTF's](https://learn.cylabacademy.org/learning-paths/16), 13 sorunun hepsi tamam. Şimdi [General Skills in CTF's](https://learn.cylabacademy.org/learning-paths/14) yolundayım.
 
 | Soru | Kategori | Zorluk | Yazı |
 | --- | --- | --- | :---: |
@@ -47,6 +47,9 @@ Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://
 | **[Packets Primer](https://learn.cylabacademy.org/library/286)** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/medium.svg" alt="Medium"> | [Oku](forensics/packets-primer.md) |
 | **[Wireshark doo dooo do doo...](https://learn.cylabacademy.org/library/115)** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/medium.svg" alt="Medium"> | [Oku](forensics/wireshark-doo-dooo-do-doo.md) |
 | **[Trivial Flag Transfer Protocol](https://learn.cylabacademy.org/library/103)** | <img src="gorseller/etiket/forensics.svg" alt="Forensics"> | <img src="gorseller/etiket/medium.svg" alt="Medium"> | [Oku](forensics/trivial-flag-transfer-protocol.md) |
+| **[Nice netcat...](https://learn.cylabacademy.org/library/156)** | <img src="gorseller/etiket/general-skills.svg" alt="General Skills"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Oku](general-skills/nice-netcat.md) |
+| **[First Find](https://learn.cylabacademy.org/library/320)** | <img src="gorseller/etiket/general-skills.svg" alt="General Skills"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Oku](general-skills/first-find.md) |
+| **[Magikarp Ground Mission](https://learn.cylabacademy.org/library/189)** | <img src="gorseller/etiket/general-skills.svg" alt="General Skills"> | <img src="gorseller/etiket/easy.svg" alt="Easy"> | [Oku](general-skills/magikarp-ground-mission.md) |
 
 ## 📚 Rehberler
 
