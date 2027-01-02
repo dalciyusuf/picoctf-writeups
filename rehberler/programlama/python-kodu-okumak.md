@@ -70,6 +70,8 @@ NameError: name 'renkk' is not defined. Did you mean: 'renk'?
 | `IndentationError` | Girinti yanlış |
 | `FileNotFoundError` | Dosya adı ya da klasör yanlış |
 
+Python'da satır başındaki boşluk "bu satır üsttekinin içinde" demektir. `unexpected indent` görürsen o satırda fazladan boşluk vardır. Hatanın söylediği satıra doğrudan gitmek için: `nano +20 betik.py` dosyayı 20. satırda açar.
+
 ## <img src="../../gorseller/rehber/baslik-kisaca.svg" alt="Kısaca" width="100%">
 
 Karşılaştırma satırını bul ve değerin izini geriye doğru sür. Hata alırsan önce son satırı ve satır numarasını oku.

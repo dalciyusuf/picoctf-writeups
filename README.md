@@ -59,7 +59,8 @@ Sırayla gittiğim yol: [The Beginner's Guide to the Challenge Library](https://
 
 | Rehber | Ne anlatır |
 | --- | --- |
-| [Linux'ta ilk adımlar](rehberler/linux/linux-temelleri.md) | Program çalıştırmak, yardım okumak, `ssh` ve `nc`, arşiv açmak |
+| [Linux'ta ilk adımlar](rehberler/linux/linux-temelleri.md) | Program ve script çalıştırmak, yardım okumak, `ssh` ve `nc`, arşiv açmak |
+| [Gezinmek ve bulmak](rehberler/linux/gezinmek-ve-bulmak.md) | Kısa yollar, `ls`, `find`, `less` ve Tab |
 | [Dosyada yazı aramak](rehberler/linux/dosyada-arama.md) | `file`, `strings`, `grep`, `exiftool` ve boş dönen aramalar |
 | [Paketler](rehberler/linux/paketler.md) | `apt`, `dpkg -I`, `gem` ve `sudo` ile açılan programın dosyaları |
 

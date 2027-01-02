@@ -27,6 +27,8 @@ echo 'bWVyaGFiYQ==' | base64 -d   # merhaba
 
 CyberChef gibi araçlarda yön önemlidir: **From Base64** çözer, **To Base64** bir kez daha kodlar.
 
+Aynı kural sayılarda da geçerli: **From Decimal** `97`'yi `a` yapar, **To Decimal** `a`'yı `97` yapar. Sayının başında `0x` varsa onluk değil onaltılıktır, o zaman **From Hex**.
+
 ## <img src="../../gorseller/rehber/baslik-sayilar.svg" alt="Onaltılık ve ikili" width="100%">
 
 Baştaki `0x`, sayının parçası değil, "bu sayı onaltılık (hexadecimal)" işaretidir. Onaltılıkta `0-9` sonrası `A-F` (10-15) gelir.

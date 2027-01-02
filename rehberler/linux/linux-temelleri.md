@@ -18,6 +18,23 @@ Python betiğini `python3 betik.py` diye çalıştırırsan izin gerekmez, çün
 > [!WARNING]
 > Kaynağını bilmediğin bir dosyayı çalıştırma.
 
+## <img src="../../gorseller/rehber/baslik-script.svg" alt="Script çalıştırmak" width="100%">
+
+Script, komutların alt alta yazıldığı düz metin dosyasıdır; sonu çoğunlukla `.sh` olur. Çalıştırınca komutlar yukarıdan aşağı sırayla işler:
+
+```bash
+bash yedekle.sh belgeler
+```
+
+Dosya adından sonra yazdığın şeye **argüman** denir, script onu içeride `$1` adıyla görür. Eksik bırakırsan çoğu script kalıbını yazar: `Usage: yedekle.sh <klasor>`.
+
+| Yazılış | `chmod +x` gerekir mi? |
+| --- | --- |
+| `bash yedekle.sh` | Hayır |
+| `./yedekle.sh` | Evet |
+
+Düz metin olduğu için çalıştırmadan önce `cat yedekle.sh` ile ne yaptığını oku.
+
 ## <img src="../../gorseller/rehber/baslik-yardim.svg" alt="Seçenekler ve yardım" width="100%">
 
 Linux'ta seçenekler `/` ile değil `-` ile yazılır. Kısa seçenek tek tire (`-h`), uzun seçenek çift tire (`--help`) alır. Her program ikisini de tanımayabilir.
@@ -40,6 +57,8 @@ Usage: cevir (-e | -d) [dosya]
 
 Bu bir gelenektir, her program birebir uymaz.
 
+Daha uzun açıklama için kılavuz sayfasını aç: `man grep`. Çıkmak için `q`.
+
 ## <img src="../../gorseller/rehber/baslik-baglanmak.svg" alt="Uzak sunucuya bağlanmak" width="100%">
 
 | | <img src="../../gorseller/rehber/ssh.svg" alt="ssh"> | <img src="../../gorseller/rehber/nc.svg" alt="nc"> |
@@ -49,7 +68,9 @@ Bu bir gelenektir, her program birebir uymaz.
 | Şifreleme | Var | Yok |
 | Yazılış | `ssh kullanici@sunucu -p 2222` | `nc sunucu 2222` |
 
-`ssh`'de port `-p` ile verilir, `nc`'de sunucudan sonra düz yazılır. `ssh`'de kullanıcı adını yazmazsan kendi bilgisayarındaki adın gönderilir.
+`ssh`'de port `-p` ile verilir, `nc`'de sunucudan sonra düz yazılır. `-p`'yi yazmazsan `ssh` 22. porta gider; `nc`'nin ise varsayılan portu yoktur. `ssh`'de kullanıcı adını yazmazsan kendi bilgisayarındaki adın gönderilir.
+
+`ssh` bir sunucuya ilk kez bağlanırken parmak izini (fingerprint) gösterip güvenip güvenmediğini sorar. `yes` dersen kaydeder; aynı adresin parmak izi sonradan değişirse seni uyarır.
 
 ## <img src="../../gorseller/rehber/baslik-arsiv.svg" alt="Arşiv açmak" width="100%">
 
@@ -64,7 +85,7 @@ Bu bir gelenektir, her program birebir uymaz.
 
 ## <img src="../../gorseller/rehber/baslik-tab-tusu.svg" alt="Tab ile tamamlama" width="100%">
 
-Adın ilk birkaç harfini yazıp `Tab` tuşuna bas, terminal gerisini tamamlar. Aynı harflerle başlayan birden çok ad varsa bir kez daha basınca seçenekleri listeler. Uzun ve karışık adlarda yazım hatasını önler.
+Adın ilk birkaç harfini yazıp `Tab` tuşuna bas, terminal gerisini tamamlar. Aynı harflerle başlayan birden çok ad varsa bir kez daha basınca seçenekleri listeler. Uzun ve karışık adlarda yazım hatasını önler. Ayrıntısı [Gezinmek ve bulmak](gezinmek-ve-bulmak.md) rehberinde.
 
 ## <img src="../../gorseller/rehber/baslik-kisaca.svg" alt="Kısaca" width="100%">
 
